@@ -2,6 +2,8 @@
 
 source env_vars.sh
 
+uv venv --python=3.12
+source .venv/bin/activate
 
 echo "1. install inference frameworks and pytorch they need"
 if [ $USE_SGLANG -eq 1 ]; then
